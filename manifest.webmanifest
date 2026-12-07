@@ -1,0 +1,18 @@
+{
+  "name": "HKDSE M1 個人化學習及 AI 判改 App",
+  "short_name": "DSE M1 學習",
+  "description": "余振強紀念中學 HKDSE M1 個人化強弱診斷、分類練習、AI 手寫判改及三個月成績追蹤 App",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
